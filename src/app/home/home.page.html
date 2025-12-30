@@ -11,6 +11,7 @@
 
   <ion-toolbar color="light">
     <ion-select
+      class="ml-4"
       [ngModel]="selectedCategoryFilter()"
       (ionChange)="selectedCategoryFilter.set($event.detail.value)"
       interface="popover"
