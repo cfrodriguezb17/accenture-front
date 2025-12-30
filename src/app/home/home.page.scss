@@ -25,3 +25,12 @@
 #container a {
   text-decoration: none;
 }
+
+ion-item {
+  --padding-start: 16px;
+}
+
+.text-medium {
+  color: var(--ion-color-medium);
+  font-size: 1.1rem;
+}
